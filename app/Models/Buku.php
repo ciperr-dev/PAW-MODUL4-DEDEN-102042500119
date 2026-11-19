@@ -11,13 +11,16 @@ class Buku extends Model
 
     protected $table = 'buku';
 
+    /**
+     * TODO 2: Menambahkan 'cover' pada $fillable
+     */
     protected $fillable = [
         'judul',
         'penulis',
         'penerbit',
         'tahun_terbit',
         'stok',
-        // TODO 2: Tambahkan kolom 'cover' pada properti $fillable
+        'cover',
     ];
 
     public function peminjaman()
